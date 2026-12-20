@@ -37,11 +37,11 @@ SaskOne is in development. The lines below describe proposed features. Examples 
 - [Apps](https://saskone.ca/apps/) — Assign Friday’s review to a colleague. The file, task and calendar show the change together.
 - [Tai](https://saskone.ca/tai/) — Add on-site AI if it helps. Tai flags a missing statement. Your reviewer checks the source before calling the client.
 - [Key Check](https://saskone.ca/reserve/) — Bring one job to a 30-minute review. Leave with a one-page map of the file, who can open it and what to check first.
-- [Reserve your Box](https://saskone.ca/pre-order/) — Choose a setup and join the founding list without payment. You decide whether to buy once you see the price. A Key Check is separate.
+- [Reserve your Box](https://saskone.ca/pre-order/) — Choose a setup and join the founding list without payment. Pricing at launch. A Key Check is separate.
 
 Full specifications at launch. [Talk to us](https://saskone.ca/pre-order/).
 
-A pre-order holds no equipment, appointment or delivery date. The standalone Key Check form is a preview. Keep client details out of requests.
+A pre-order holds no equipment, appointment or delivery date. Send your Key Check request by email. Our team confirms the time by email within one business day. Keep client details out of requests.
 
 ## Office questions
 
@@ -103,19 +103,19 @@ Bring one task to a 30-minute conversation with the Saskatoon team. Map where th
 
 ### How many Boxes are included for two offices?
 
-The proposed setup includes two main Boxes, one at each office, and one shared standby. You can remove the standby during pre-order.
+Start with one main Box per office. You can add a shared spare.
 
 ### How do I pre-order a Box?
 
-Choose your locations, standby, Tai, team size and Apps. Review your contact details and choices, give consent and reserve without payment. You decide whether to buy after you see the price.
+Choose your setup, review your details and open the email draft. Press Send in your email to request a place without payment.
 
-### Does a pre-order guarantee delivery or book a Key Check?
+### Does a pre-order guarantee delivery or include a Key Check?
 
 No. A reservation puts your office on the founding list. It holds no equipment or delivery date. A Key Check needs a separate confirmed time.
 
 ### How can I leave the founding list?
 
-Email KeyHolder@SaskOne.ca from the address you used to reserve. Ask to be removed and keep your reservation number for reference.
+Email KeyHolder@SaskOne.ca from the address you used to reserve. Ask to be removed.
 
 ## Box questions
 
@@ -154,18 +154,18 @@ Yes. Choose “Not now” or “Not sure” for Tai. The reservation takes no pa
 - [Box](https://saskone.ca/box/) — Your data. Safe in your own office. Explore a proposed Saskatchewan office file server, local access during an internet outage and backup recovery.
 - [Apps](https://saskone.ca/apps/) — Type it once. Nothing slips. Follow a Regina practice as a colleague takes over Friday’s review across a file, task and calendar.
 - [Tai](https://saskone.ca/tai/) — On-site AI. Your people serve more clients. See a Saskatoon reviewer check a missing statement against office records in a simulated example.
-- [Data ownership](https://saskone.ca/sovereign/) — Trace a working file to a Box in Saskatchewan. Map where a separate backup would sit and who controls access to each copy.
+- [Data Ownership](https://saskone.ca/sovereign/) — Trace a working file to a Box in Saskatchewan. Map where a separate backup would sit and who controls access to each copy.
 - [Security](https://saskone.ca/security/) — See how your office can give staff access to files while keeping guest access separate. Practise restoring a sample folder in a Regina office.
-- [Specifications](https://saskone.ca/specs/) — Compare SaskOne equipment by office role and approximate size. Full specifications at launch.
+- [Box Options](https://saskone.ca/specs/) — Compare SaskOne equipment by office role and approximate size. Full specifications at launch.
 - [Support](https://saskone.ca/support/) — Plan a restore rehearsal with the Saskatoon team. Identify what to check if a folder disappears, a server fails or the internet drops.
 - [FAQ](https://saskone.ca/faq/) — Find answers for Saskatchewan offices about Canadian data storage, cyber attack recovery, internet outages, AI privacy and pre-orders.
-- [The film](https://saskone.ca/story/) — Read the SaskOne film transcript or download captions. Follow a fictional office from an internet outage to a missing statement.
+- [Our Story](https://saskone.ca/story/) — Read the SaskOne film transcript or download captions. Follow a fictional office from an internet outage to a missing statement.
 - [Reserve your Box](https://saskone.ca/pre-order/) — Choose your office setup and join the SaskOne founding list without payment. Review your Box count, Tai preference and Apps before reserving.
 - [First Look](https://saskone.ca/confirmation/) — Invitation only. SaskOne First Look is at Confederation Inn in Saskatoon on December 21, 2026 at 6:30 pm Saskatchewan time.
 - [List information](https://saskone.ca/pre-order-terms/) — See what joining the SaskOne founding list means, how to request removal and why a reservation is separate from an appointment.
-- [Privacy](https://saskone.ca/privacy/) — See what the SaskOne preview saves for pre-orders, how Key Check requests differ and how to ask for a change or removal.
+- [Privacy](https://saskone.ca/privacy/) — See how SaskOne uses email for pre-orders, how Key Check requests differ and how to ask for a change or removal.
 - [Terms](https://saskone.ca/terms/) — Read the terms for SaskOne examples, proposed equipment, appointment confirmation and reservations before launch.
-- [Key Check](https://saskone.ca/reserve/) — Preview a 30-minute Key Check with the Saskatoon team. Trace one job, see a sample map and review your office file access.
+- [Key Check](https://saskone.ca/reserve/) — Request a 30-minute video call to review your office files, access and backup.
 - [Core Box hardware](https://saskone.ca/box/core-box/) — Core Box · Proposed configuration. Share a calendar, chat and edit a document together on equipment you own.
 - [Tai hardware](https://saskone.ca/box/tai/) — Tai · Proposed configuration. Tai checks the material your office chooses. Your team checks the source in Apps.
 - [Desk hardware](https://saskone.ca/box/desk/) — Desk · Proposed configuration. Fit the working files into a smaller office. Measure the shelf and leave room to open the door.

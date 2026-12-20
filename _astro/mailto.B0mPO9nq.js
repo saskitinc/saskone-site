@@ -1,0 +1,5 @@
+const m="keyholder@saskone.ca",u="sales@saskone.ca";function d(t,{name:f,email:k,business:n,city:a,day:o,config:e,task:l,preference:r,spare:b}){const c=o?"SaskOne Key Check request":"SaskOne Box pre-order",i=[o?"Please arrange a Key Check by video.":"Please reserve my SaskOne setup.",...o?["Preferred day (Saskatchewan time): "+o,"Office task: "+l.trim()]:[],...r?["Discuss: "+r]:[],"","Name: "+f.trim(),"Email: "+k.trim(),...n?["Business: "+n]:[],...a?["City: "+a]:[],...e?["","Current setup","Offices: "+(Number.isInteger(e.offices)?e.offices:"To confirm"),"Boxes: "+(Number.isInteger(e.box_count)?e.box_count:"To confirm"),"Spare: "+b,"Tai: "+e.tai,"Team: "+e.seats,"Apps: "+e.apps.join(", ")]:[],"",o?"SaskIT may contact me about this Key Check.":"SaskIT may save my details and contact me about this pre-order."].join(`\r
+`),s=t.querySelector("a");s.href="mailto:"+m+"?cc="+u+"&subject="+encodeURIComponent(c)+"&body="+encodeURIComponent(i),s.textContent=m,t.querySelector("p").textContent="Cc: "+u+`
+Subject: `+c+`
+
+`+i,t.hidden=!1,t.focus(),s.click()}export{d as o};
