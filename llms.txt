@@ -37,7 +37,7 @@ SaskOne is in development. The lines below describe proposed features. Examples 
 - [Apps](https://saskone.ca/apps/) — Assign Friday’s review to a colleague. The file, task and calendar show the change together.
 - [Tai](https://saskone.ca/tai/) — Add on-site AI if it helps. Tai flags a missing statement. Your reviewer checks the source before calling the client.
 - [Key Check](https://saskone.ca/reserve/) — Bring one job to a 30-minute review. Leave with a one-page map of the file, who can open it and what to check first.
-- [Reserve your Box](https://saskone.ca/pre-order/) — Choose a setup and join the founding list without payment. Pricing at launch. A Key Check is separate.
+- [Pre-order](https://saskone.ca/pre-order/) — Choose a setup and join the founding list without payment. Pricing at launch. A Key Check is separate.
 
 Full specifications at launch. [Talk to us](https://saskone.ca/pre-order/).
 
@@ -50,7 +50,7 @@ A pre-order holds no equipment, appointment or delivery date. Send your Key Chec
 - [Data Ownership](https://saskone.ca/sovereign/) — Trace a working file to a Box in Saskatchewan. Map where a separate backup would sit and who controls access to each copy.
 - [Security](https://saskone.ca/security/) — See how your office can give staff access to files while keeping guest access separate. Practise restoring a sample folder in a Regina office.
 - [Box Options](https://saskone.ca/specs/) — Compare SaskOne equipment by office role and approximate size. Full specifications at launch.
-- [Support](https://saskone.ca/support/) — Plan a restore rehearsal with the Saskatoon team. Identify what to check if a folder disappears, a server fails or the internet drops.
+- [Support](https://saskone.ca/support/) — Plan a restore rehearsal with the Saskatoon team. Identify what to check if a folder disappears or the internet drops.
 - [About SaskOne](https://saskone.ca/about/) — See why SaskIT Solutions is building SaskOne in Saskatoon and how a Key Check connects a Saskatchewan office task to a proposed Box setup.
 - [List information](https://saskone.ca/pre-order-terms/) — See what joining the SaskOne founding list means, how to request removal and why a reservation is separate from an appointment.
 - [Privacy](https://saskone.ca/privacy/) — See how SaskOne uses email for pre-orders, how Key Check requests differ and how to ask for a change or removal.
