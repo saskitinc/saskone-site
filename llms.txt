@@ -39,7 +39,7 @@ SaskOne is in development. The lines below describe proposed features. Examples 
 - [Key Check](https://saskone.ca/reserve/) — Bring one job to a 30-minute review. Leave with a one-page map of the file, who can open it and what to check first.
 - [Pre-order](https://saskone.ca/pre-order/) — Choose a setup and join the founding list without payment. Pricing at launch. A Key Check is separate.
 
-Full specifications at launch. [Talk to us](https://saskone.ca/pre-order/).
+Full specifications at launch. [Request a Key Check](https://saskone.ca/reserve/).
 
 A pre-order holds no equipment, appointment or delivery date. Send your Key Check request by email. Our team confirms the time by email within one business day. Keep client details out of requests.
 
