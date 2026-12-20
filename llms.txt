@@ -1,0 +1,57 @@
+# SaskOne
+
+> SaskIT Solutions in Saskatoon is developing SaskOne for small and medium-sized Canadian offices, starting in Saskatchewan. It brings an office file server, connected tools and optional on-site AI together.
+
+Who holds the key to your business? You do.
+Sovereign. Secure. Intelligent.
+Built in Saskatchewan, for Canada.
+Start with the Box. Build up when you're ready.
+#WhoHoldsTheKey
+
+SaskOne is in development. The lines below describe proposed features. Examples are simulations. Local file access needs power and the office network. Remote access needs internet. Confirm backup locations, recovery times and AI permissions for each office.
+
+## SaskOne Box
+
+- Your data. Safe in your own office.
+- Reach your files anywhere, even by phone.
+- Locked down like a vault. Sleep easy.
+- Keeps working when the internet doesn't.
+
+## SaskOne Apps
+
+- Type it once. Nothing slips.
+- Every job, every client. One glance.
+- One login. Fewer tools, fewer errors.
+- Whole team in sync. No chasing updates.
+
+## SaskOne Tai
+
+- On-site AI. Your people serve more clients.
+- Sees trouble coming. Gives clear options.
+- Takes the busywork. Lifts the stress.
+- Knows your field. Answers only to you.
+
+## How it works
+
+- [Box](https://saskone.ca/box/) — Keep the working file in your office. If the internet drops, local access still depends on power and the office network.
+- [Apps](https://saskone.ca/apps/) — Assign Friday’s review to a colleague. The file, task and calendar show the change together.
+- [Tai](https://saskone.ca/tai/) — Add on-site AI if it helps. Tai flags a missing statement. Your reviewer checks the source before calling the client.
+- [Key Check](https://saskone.ca/reserve/) — Bring one job to a 30-minute review. Leave with a one-page map of the file, who can open it and what to check first.
+- [Reserve your Box](https://saskone.ca/pre-order/) — Choose a setup and join the founding list without payment. You decide whether to buy once you see the price. A Key Check is separate.
+
+Full specifications at launch. [Talk to us](https://saskone.ca/pre-order/).
+
+A pre-order holds no equipment, appointment or delivery date. The standalone Key Check form is a preview. Keep client details out of requests.
+
+## Key pages
+
+- [Overview](https://saskone.ca/) — Who holds the key to your business? You do. Explore the proposed SaskOne Box, Apps and optional on-site AI for Saskatchewan offices.
+- [FAQ](https://saskone.ca/faq/) — Find answers for Saskatchewan offices about Canadian data storage, cyber attack recovery, internet outages, AI privacy and pre-orders.
+- [Data ownership](https://saskone.ca/sovereign/) — Trace a working file to a Box in Saskatchewan. Map where a separate backup would sit and who controls access to each copy.
+- [Security](https://saskone.ca/security/) — See how your office can give staff access to files while keeping guest access separate. Practise restoring a sample folder in a Regina office.
+- [Specifications](https://saskone.ca/specs/) — Compare SaskOne equipment by office role and approximate size. Full specifications at launch.
+- [Support](https://saskone.ca/support/) — Plan a restore rehearsal with the Saskatoon team. Identify what to check if a folder disappears, a server fails or the internet drops.
+- [About SaskOne](https://saskone.ca/about/) — See why SaskIT Solutions is building SaskOne in Saskatoon and how a Key Check connects a Saskatchewan office task to a proposed Box setup.
+- [List information](https://saskone.ca/pre-order-terms/) — See what joining the SaskOne founding list means, how to request removal and why a reservation is separate from an appointment.
+- [Privacy](https://saskone.ca/privacy/) — See what the SaskOne preview saves for pre-orders, how Key Check requests differ and how to ask for a change or removal.
+- [First Look](https://saskone.ca/confirmation/) — Invitation only. SaskOne First Look is at Confederation Inn in Saskatoon on December 21, 2026 at 6:30 pm Saskatchewan time.

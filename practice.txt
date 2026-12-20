@@ -1,0 +1,10 @@
+SaskOne · Practice questions for your office
+Use fictional records. Keep the answers with your team.
+
+Internet outage — With power and the office network on, can an authorised colleague open the working file? Which outside service waits?
+Deletion — Who can restore Thursday’s version to a separate folder and check the figures? When was the last rehearsal?
+Server failure — Who starts a changeover? Which equipment and timing have been confirmed?
+Lost Fob — Who can revoke access and how will the colleague sign back in?
+Upkeep — Who applies updates, monitors warnings and answers a call? Confirm service hours and travel arrangements.
+
+Record one next step, its owner and a date.

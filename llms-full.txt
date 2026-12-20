@@ -1,0 +1,177 @@
+# SaskOne
+
+> SaskIT Solutions in Saskatoon is developing SaskOne for small and medium-sized Canadian offices, starting in Saskatchewan. It brings an office file server, connected tools and optional on-site AI together.
+
+Who holds the key to your business? You do.
+Sovereign. Secure. Intelligent.
+Built in Saskatchewan, for Canada.
+Start with the Box. Build up when you're ready.
+#WhoHoldsTheKey
+
+SaskOne is in development. The lines below describe proposed features. Examples are simulations. Local file access needs power and the office network. Remote access needs internet. Confirm backup locations, recovery times and AI permissions for each office.
+
+## SaskOne Box
+
+- Your data. Safe in your own office.
+- Reach your files anywhere, even by phone.
+- Locked down like a vault. Sleep easy.
+- Keeps working when the internet doesn't.
+
+## SaskOne Apps
+
+- Type it once. Nothing slips.
+- Every job, every client. One glance.
+- One login. Fewer tools, fewer errors.
+- Whole team in sync. No chasing updates.
+
+## SaskOne Tai
+
+- On-site AI. Your people serve more clients.
+- Sees trouble coming. Gives clear options.
+- Takes the busywork. Lifts the stress.
+- Knows your field. Answers only to you.
+
+## How it works
+
+- [Box](https://saskone.ca/box/) — Keep the working file in your office. If the internet drops, local access still depends on power and the office network.
+- [Apps](https://saskone.ca/apps/) — Assign Friday’s review to a colleague. The file, task and calendar show the change together.
+- [Tai](https://saskone.ca/tai/) — Add on-site AI if it helps. Tai flags a missing statement. Your reviewer checks the source before calling the client.
+- [Key Check](https://saskone.ca/reserve/) — Bring one job to a 30-minute review. Leave with a one-page map of the file, who can open it and what to check first.
+- [Reserve your Box](https://saskone.ca/pre-order/) — Choose a setup and join the founding list without payment. You decide whether to buy once you see the price. A Key Check is separate.
+
+Full specifications at launch. [Talk to us](https://saskone.ca/pre-order/).
+
+A pre-order holds no equipment, appointment or delivery date. The standalone Key Check form is a preview. Keep client details out of requests.
+
+## Office questions
+
+### Will our files stay in Canada?
+
+The working copy would sit on a Box in your Saskatchewan office. Check where each backup, remote copy and connected service stores data before moving files.
+
+### What can we open if the internet goes down?
+
+With power and the office network running, staff could open files stored on the Box. Remote access, outside email and online services need an internet connection.
+
+### Can we recover files after a cyber attack?
+
+Recovery depends on having a clean backup from before the attack. A standby Box covers equipment failure. It cannot undo changes to a file. Ask to test a restore and time it.
+
+### What is the difference between standby and backup?
+
+A standby Box can take over if the main unit fails. A backup holds an earlier copy. If someone overwrites a spreadsheet on Friday, you need a copy from before that edit.
+
+### Does the service key open client files?
+
+No. The key opens the case. Signing in and getting permission to read a folder are separate steps.
+
+### Which Apps are included?
+
+The example connects a file, a task and a calendar. You can request files, scheduling, forms and intake, an accounting link or a client portal. The final bundle and connections are still to be confirmed.
+
+### Where would Apps keep our client records?
+
+In the proposed setup, Apps use the working record on your Box in Canada. Check what a portal or accounting connection would copy elsewhere.
+
+### Can we still see the schedule during an internet outage?
+
+The local file may still open on a powered office network. Check the calendar and each connection separately. An outside scheduling service would need internet access.
+
+### What happens if the usual reviewer is away?
+
+In the Apps example, a colleague takes over Friday’s review. The file, task and calendar show the new reviewer. The May 15 filing deadline stays the same.
+
+### Can we share tasks without letting AI read them?
+
+Yes. Tai is optional. Your team can plan a handoff in Apps without adding AI to the setup.
+
+### Would Tai process our paperwork in Canada?
+
+Tai would work beside your Box in your Saskatchewan office. Confirm where each source file, saved answer and backup would be kept.
+
+### Who chooses what Tai can read?
+
+Your office chooses the material Tai may use. For a privacy check, trace a sample question from the source folder to the answer and confirm who can see both.
+
+### What would Tai add to the Box and Apps?
+
+In the example, Tai checks a folder against your procedure and flags a missing March statement. Your reviewer checks the source and decides whether to ask for it.
+
+### What happens at a Key Check?
+
+Bring one task to a 30-minute conversation with the Saskatoon team. Map where the file sits, who can open it and what to check first. Describe the job without sharing client files.
+
+### How many Boxes are included for two offices?
+
+The proposed setup includes two main Boxes, one at each office, and one shared standby. You can remove the standby during pre-order.
+
+### How do I pre-order a Box?
+
+Choose your locations, standby, Tai, team size and Apps. Review your contact details and choices, give consent and reserve without payment. You decide whether to buy after you see the price.
+
+### Does a pre-order guarantee delivery or book a Key Check?
+
+No. A reservation puts your office on the founding list. It holds no equipment or delivery date. A Key Check needs a separate confirmed time.
+
+### How can I leave the founding list?
+
+Email KeyHolder@SaskOne.ca from the address you used to reserve. Ask to be removed and keep your reservation number for reference.
+
+## Box questions
+
+### Does putting a file on the Box give AI access?
+
+You can use the Box without AI. If you add Tai, agree on which folders it may use and who can see its answers.
+
+## Apps questions
+
+### After a cyber attack, how do we check a restored job?
+
+Start with a clean backup. Compare the restored file, assigned reviewer and deadline with your last verified records. Confirm which App records the backup covers.
+
+### Do I have to choose every App when I pre-order?
+
+No. Choose the tasks you want help with or select “Not sure”. You can reserve without payment and review the connections at a Key Check.
+
+## Tai questions
+
+### Can Tai recover records after a cyber attack?
+
+No. Tai is for reviewing work. Recovery requires a clean backup and a tested restore process. Verify the source records before using them with Tai again.
+
+### Would Tai keep working if our internet went down?
+
+Tai is planned for on-site processing. Offline operation still needs testing for your task. A record held only in an outside service may be unavailable.
+
+### Can I pre-order the Box and decide on Tai later?
+
+Yes. Choose “Not now” or “Not sure” for Tai. The reservation takes no payment. Confirm hardware compatibility before adding Tai.
+
+## All pages
+
+- [About SaskOne](https://saskone.ca/about/) — See why SaskIT Solutions is building SaskOne in Saskatoon and how a Key Check connects a Saskatchewan office task to a proposed Box setup.
+- [Overview](https://saskone.ca/) — Who holds the key to your business? You do. Explore the proposed SaskOne Box, Apps and optional on-site AI for Saskatchewan offices.
+- [Box](https://saskone.ca/box/) — Your data. Safe in your own office. Explore a proposed Saskatchewan office file server, local access during an internet outage and backup recovery.
+- [Apps](https://saskone.ca/apps/) — Type it once. Nothing slips. Follow a Regina practice as a colleague takes over Friday’s review across a file, task and calendar.
+- [Tai](https://saskone.ca/tai/) — On-site AI. Your people serve more clients. See a Saskatoon reviewer check a missing statement against office records in a simulated example.
+- [Data ownership](https://saskone.ca/sovereign/) — Trace a working file to a Box in Saskatchewan. Map where a separate backup would sit and who controls access to each copy.
+- [Security](https://saskone.ca/security/) — See how your office can give staff access to files while keeping guest access separate. Practise restoring a sample folder in a Regina office.
+- [Specifications](https://saskone.ca/specs/) — Compare SaskOne equipment by office role and approximate size. Full specifications at launch.
+- [Support](https://saskone.ca/support/) — Plan a restore rehearsal with the Saskatoon team. Identify what to check if a folder disappears, a server fails or the internet drops.
+- [FAQ](https://saskone.ca/faq/) — Find answers for Saskatchewan offices about Canadian data storage, cyber attack recovery, internet outages, AI privacy and pre-orders.
+- [The film](https://saskone.ca/story/) — Read the SaskOne film transcript or download captions. Follow a fictional office from an internet outage to a missing statement.
+- [Reserve your Box](https://saskone.ca/pre-order/) — Choose your office setup and join the SaskOne founding list without payment. Review your Box count, Tai preference and Apps before reserving.
+- [First Look](https://saskone.ca/confirmation/) — Invitation only. SaskOne First Look is at Confederation Inn in Saskatoon on December 21, 2026 at 6:30 pm Saskatchewan time.
+- [List information](https://saskone.ca/pre-order-terms/) — See what joining the SaskOne founding list means, how to request removal and why a reservation is separate from an appointment.
+- [Privacy](https://saskone.ca/privacy/) — See what the SaskOne preview saves for pre-orders, how Key Check requests differ and how to ask for a change or removal.
+- [Terms](https://saskone.ca/terms/) — Read the terms for SaskOne examples, proposed equipment, appointment confirmation and reservations before launch.
+- [Key Check](https://saskone.ca/reserve/) — Preview a 30-minute Key Check with the Saskatoon team. Trace one job, see a sample map and review your office file access.
+- [Core Box hardware](https://saskone.ca/box/core-box/) — Core Box · Proposed configuration. Share a calendar, chat and edit a document together on equipment you own.
+- [Tai hardware](https://saskone.ca/box/tai/) — Tai · Proposed configuration. Tai checks the material your office chooses. Your team checks the source in Apps.
+- [Desk hardware](https://saskone.ca/box/desk/) — Desk · Proposed configuration. Fit the working files into a smaller office. Measure the shelf and leave room to open the door.
+- [Backup Desk hardware](https://saskone.ca/box/backup-desk/) — Backup Desk · Proposed configuration. Friday’s edit overwrote Thursday’s figures. Which copy would you restore?
+- [Rack hardware](https://saskone.ca/box/rack/) — Rack · Proposed configuration. Open local files from the rack while power and the local network stay on.
+- [Backup Rack hardware](https://saskone.ca/box/backup-rack/) — Backup Rack · For comparison only · Proposed configuration. A separate rack can hold an earlier copy at a second site.
+- [Branch hardware](https://saskone.ca/box/branch/) — Branch · For comparison only · Proposed configuration. Follow one request from a Warman desk to the main office in Saskatoon.
+- [Key hardware](https://saskone.ca/box/key/) — Key · Proposed configuration. Choose who can open the case and where to keep the spare.
+- [Fob hardware](https://saskone.ca/box/fob/) — Fob · Proposed configuration. Signing in and opening a particular file are separate steps.

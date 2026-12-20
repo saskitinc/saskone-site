@@ -4,8 +4,10 @@ PRODID:-//SaskOne//First Look//EN
 BEGIN:VEVENT
 UID:first-look-20261221@saskone.ca
 DTSTAMP:20261220T000000Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261222
+DTSTART:20261222T003000Z
+LOCATION:Confederation Inn\, Saskatoon
+DESCRIPTION:By invitation only. Reply to your invitation to attend.
+SEQUENCE:1
 SUMMARY:SaskOne First Look
 URL:https://saskone.ca/pre-order/
 END:VEVENT
