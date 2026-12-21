@@ -154,6 +154,7 @@ Yes. Choose “Not now” or “Not sure yet” for Tai. The reservation takes n
 - [Box](https://saskone.ca/box/) — Your data. Safe in your own office. Explore a proposed Saskatchewan office file server, local access during an internet outage and backup recovery.
 - [Apps](https://saskone.ca/apps/) — Type it once. Nothing slips. Follow a Regina practice as a colleague handles Friday’s review across a file, task and calendar.
 - [Tai](https://saskone.ca/tai/) — On-site AI. Your people serve more clients. See a Saskatoon reviewer check a missing statement against office records in a simulated example.
+- [Fleming](https://saskone.ca/fleming/) — See how Fleming connects the Box, Apps and Tai in your office. SaskIT builds and updates the operating system in Saskatchewan.
 - [Data Ownership](https://saskone.ca/sovereign/) — Trace a working file to a Box in Saskatchewan. Map where a separate backup would sit and who controls access to each copy.
 - [Security](https://saskone.ca/security/) — See how your office can give staff access to files while keeping guest access separate. Practise restoring a sample folder in a Regina office.
 - [Box Options](https://saskone.ca/specs/) — Compare SaskOne equipment by office role and approximate size. Full specifications at launch.
