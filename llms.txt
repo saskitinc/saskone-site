@@ -1,6 +1,6 @@
 # SaskOne
 
-> SaskIT Solutions in Saskatoon is developing SaskOne for small and medium-sized Canadian offices, starting in Saskatchewan. It brings an office file server, connected tools and optional on-site AI together.
+> SaskIT Inc. is developing SaskOne for Canadian offices of 10, 15 or 20+ people at one or several locations. The SaskOne Box has been tested in a real office. It brings an office file server, connected tools and optional on-site AI together.
 
 Who holds the key to your business? You do.
 Sovereign. Secure. Intelligent.
@@ -37,21 +37,21 @@ SaskOne is in development. The lines below describe proposed features. Examples 
 - [Apps](https://saskone.ca/apps/) — Assign Friday’s review to a colleague. The file, task and calendar show the change together.
 - [Tai](https://saskone.ca/tai/) — Add on-site AI if it helps. Tai flags a missing statement. Your reviewer checks the source before calling the client.
 - [Key Check](https://saskone.ca/reserve/) — Bring one job to a 30-minute review. Leave with a one-page map of the file, who can open it and what to check first.
-- [Pre-order](https://saskone.ca/pre-order/) — Choose a setup and join the founding list without payment. Pricing at launch. A Key Check is separate.
+- [Pre-booking](https://saskone.ca/pre-order/) — Request a free Key Check and tell us if you are interested in a quote.
 
 Full specifications at launch. [Request a Key Check](https://saskone.ca/reserve/).
 
-A pre-order holds no equipment, appointment or delivery date. Send your Key Check request by email. Our team confirms the time by email within one business day. Keep client details out of requests.
+SaskIT replies within one business day. Pre-booking after a quote requires a C$1,000 deposit, fully refundable until the written order and credited to the price. Payment collection is off.
 
 ## Key pages
 
-- [Overview](https://saskone.ca/) — Who holds the key to your business? You do. Explore the proposed SaskOne Box, Apps and optional on-site AI for Saskatchewan offices.
-- [FAQ](https://saskone.ca/faq/) — Find answers for Saskatchewan offices about Canadian data storage, cyber attack recovery, internet outages, AI privacy and pre-orders.
-- [Data Ownership](https://saskone.ca/sovereign/) — Trace a working file to a Box in Saskatchewan. Map where a separate backup would sit and who controls access to each copy.
+- [Overview](https://saskone.ca/) — Who holds the key to your business? You do. Explore the proposed SaskOne Box, Apps and optional on-site AI for Canadian offices.
+- [FAQ](https://saskone.ca/faq/) — Find answers for Canadian offices about Canadian data storage, cyber attack recovery, internet outages, AI privacy and pre-orders.
+- [Data Ownership](https://saskone.ca/sovereign/) — Trace a working file to a Box in your office. Map where a separate backup would sit and who controls access to each copy.
 - [Security](https://saskone.ca/security/) — See how your office can give staff access to files while keeping guest access separate. Practise restoring a sample folder in a Regina office.
 - [Box Options](https://saskone.ca/specs/) — Compare SaskOne equipment by office role and approximate size. Full specifications at launch.
 - [Support](https://saskone.ca/support/) — Plan a restore rehearsal with the Saskatoon team. Identify what to check if a folder disappears or the internet drops.
 - [About SaskOne](https://saskone.ca/about/) — See why SaskIT Solutions is building SaskOne in Saskatoon and how a Key Check connects a Saskatchewan office task to a proposed Box setup.
-- [List information](https://saskone.ca/pre-order-terms/) — See what joining the SaskOne founding list means, how to request removal and why a reservation is separate from an appointment.
-- [Privacy](https://saskone.ca/privacy/) — See how SaskOne uses email for pre-orders, how Key Check requests differ and how to ask for a change or removal.
+- [Pre-booking terms](https://saskone.ca/pre-order-terms/) — The C$1,000 deposit is fully refundable until the written order and credited to the price.
+- [Privacy](https://saskone.ca/privacy/) — How SaskIT handles requests and campaign labels.
 - [First Look](https://saskone.ca/confirmation/) — Invitation only. SaskOne First Look is at Confederation Inn in Saskatoon on December 21, 2026 at 6:30 pm Saskatchewan time.
